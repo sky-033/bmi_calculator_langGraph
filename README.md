@@ -1,6 +1,6 @@
 # Sequential BMI Calculator (LangGraph)
 
-Sequential (non-LLM) LangGraph workflow implementing the BMI Calculator example (up to the 26:00 mark of the tutorial).
+Sequential (non-LLM) LangGraph workflow implementing the BMI Calculator example.
 
 ## Workflow
 
