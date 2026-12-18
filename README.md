@@ -18,9 +18,3 @@ python -m venv .venv
 pip install -r requirements.txt
 python bmi_workflow.py
 ```
-
-## Run Tests
-
-```powershell
-python -m unittest discover -v
-```
